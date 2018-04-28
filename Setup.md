@@ -1,4 +1,3 @@
-### Setup
 #### Simple version
 1. Go to ```chrome://extensions/```
 1. Drag extension.crx onto the window
