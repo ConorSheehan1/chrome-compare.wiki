@@ -1,4 +1,3 @@
-### Options
 1. Right click on the extension icon.
 1. Click options.
 1. Pess the + button to add urls.
