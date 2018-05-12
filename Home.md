@@ -8,7 +8,7 @@ For example, it could be configured to open the production, staging, and develop
 
 # Table Of Contents
 1. [Setup](./Setup)
-1. [Options](../Options)
-1. [Usage example](../Usage-example)
-1. [Tests](../Tests)
-1. [Credit](../Credit)
+1. [Options](./Options)
+1. [Usage example](./Usage-example)
+1. [Tests](./Tests)
+1. [Credit](./Credit)
